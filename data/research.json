@@ -1,0 +1,132 @@
+{
+  "publications": [
+    {
+      "Title": "Developing a method for creating structured representations of working of systems from natural language descriptions using the SAPPhIRE model of causality",
+      "Author": "K Bhattacharya, A Majumder, AN Bhatt, <strong>S Keshwani</strong>, BSC Ranjan, A Chakrabarti",
+      "Journal": "AI EDAM, 38, e24",
+      "Year": 2024,
+      "Cited_by": "",
+      "Link": "https://doi.org/10.1017/S0890060424000118",
+      "DOI": "10.1017/S0890060424000118",
+      "Abstract": "This paper presents a method for creating structured representations of the working of systems from natural language descriptions using the SAPPhIRE model of causality. The method leverages natural language processing techniques to automatically extract and structure causal relationships from textual descriptions, enabling systematic analysis and comparison of system behaviors.",
+      "APA": "Bhattacharya, K., Majumder, A., Bhatt, A. N., Keshwani, S., Ranjan, B. S. C., & Chakrabarti, A. (2024). Developing a method for creating structured representations of working of systems from natural language descriptions using the SAPPhIRE model of causality. <em>Artificial Intelligence for Engineering Design, Analysis and Manufacturing</em>, 38, e24. https://doi.org/10.1017/S0890060424000118"
+    },
+    {
+      "Title": "Comparing Analogy-Based Methods—Bio-Inspiration and Engineering-Domain Inspiration for Domain Selection and Novelty",
+      "Author": "<strong>S Keshwani</strong>, H Casakin",
+      "Journal": "Biomimetics 9 (6), 344",
+      "Year": 2024,
+      "Cited_by": "2",
+      "Link": "https://doi.org/10.3390/biomimetics9060344",
+      "DOI": "10.3390/biomimetics9060344",
+      "Abstract": "This study explores how different analogy domains—biological, cross-domain engineering, and within-domain engineering—influence design novelty and selection frequency among novice product designers. Results indicate that biological analogies were frequently selected and significantly increased the novelty of designs compared to within-domain analogies. The research suggests that middle-domain analogies can be as effective as far-domain ones in promoting novelty.",
+      "APA": "Keshwani, S., & Casakin, H. (2024). Comparing analogy-based methods—Bio-inspiration and engineering-domain inspiration for domain selection and novelty. <em>Biomimetics</em>, 9(6), 344. https://doi.org/10.3390/biomimetics9060344"
+    },
+    {
+      "Title": "Influence of analogical domains and comprehensiveness in explanation of analogy on the novelty of designs",
+      "Author": "<strong>S Keshwani</strong>, A Chakrabarti",
+      "Journal": "Research in Engineering Design 28 (3), 381-410",
+      "Year": 2017,
+      "Cited_by": "18",
+      "Link": "https://doi.org/10.1007/s00163-016-0246-z",
+      "DOI": "10.1007/s00163-016-0246-z",
+      "Abstract": "This paper investigates the influence of analogical domains and the comprehensiveness of analogy explanations on the novelty of design outcomes. The study examines how designers utilize analogies from different domains and how the level of detail in analogy presentation affects the creative design process and resulting design novelty.",
+      "APA": "Keshwani, S., & Chakrabarti, A. (2017). Influence of analogical domains and comprehensiveness in explanation of analogy on the novelty of designs. <em>Research in Engineering Design</em>, 28(3), 381–410. https://doi.org/10.1007/s00163-016-0246-z"
+    },
+    {
+      "Title": "Comparing novelty of designs from biological-inspiration with those from brainstorming",
+      "Author": "<strong>S Keshwani</strong>, TA Lenau, S Ahmed-Kristensen, A Chakrabarti",
+      "Journal": "Journal of Engineering Design 28 (10-12), 654-680",
+      "Cited_by": "54",
+      "Year": 2017,
+      "Link": "https://doi.org/10.1080/09544828.2017.1393504",
+      "DOI": "10.1080/09544828.2017.1393504",
+      "Abstract": "This research aims to understand the significance of biological analogies in fostering novelty by comparing them with brainstorming for idea generation. Results indicate that concepts generated using 'biocards' (biological inspiration) were ideated at higher abstraction levels than those from brainstorming, and the average novelty of biocard-generated concepts was greater. The authors suggest that better training in using biological analogies can enhance design innovation.",
+      "APA": "Keshwani, S., Lenau, T. A., Ahmed-Kristensen, S., & Chakrabarti, A. (2017). Comparing novelty of designs from biological-inspiration with those from brainstorming. <em>Journal of Engineering Design</em>, 28(10-12), 654–680. https://doi.org/10.1080/09544828.2017.1393504"
+    }
+  ],
+  "collaborations": [
+    {
+      "name": "Prof. Gaetano Cascini",
+      "link": "https://mecc.polimi.it/en/research/faculty/prof-gaetano-cascini",
+      "position": "Full Professor",
+      "department": "Department of Mechanical Engineering, Politecnico di Milano, Milan, <strong>Italy</strong>",
+      "departmentLink": "https://www.mecc.polimi.it/en/"
+    },
+    {
+      "name": "Prof. Hernan Casakin",
+      "link": "https://scholar.google.co.il/citations?user=kr7wm4QAAAAJ&hl=iw",
+      "position": "Associate Professor",
+      "department": "Department of Architecture, Ariel University, <strong>Israel</strong>",
+      "departmentLink": "https://cris.ariel.ac.il/en/organisations/school-of-architecture-2"
+    },
+    {
+      "name": "Prof. Santosh Jagtap",
+      "link": "https://sites.google.com/view/santoshdesign/home",
+      "position": "Associate Professor",
+      "department": "Department of Design, <strong>IIT Guwahati</strong>, India",
+      "departmentLink": "https://www.iitg.ac.in/design/"
+    },
+    {
+      "name": "Prof. Amaresh Chakrabarti",
+      "link": "https://dm.iisc.ac.in/cpdm/facultyprofile.php?name=1",
+      "position": "Professor and Chair",
+      "department": "Centre for Product Design and Manufacturing, <strong>IISc Bangalore</strong>",
+      "departmentLink": "https://dm.iisc.ac.in/dm/"
+    },
+    {
+      "name": "Prof. E.Z. Opiyo",
+      "link": "https://scholar.google.com/citations?user=3SAp_hIAAAAJ&hl=en",
+      "position": "Professor",
+      "department": "St. Joseph University, Dar-es-salaam, <strong>Tanzania</strong>",
+      "departmentLink": "https://www.sjuit.ac.tz/"
+    },
+    {
+      "name": "Prof. Srinivasan Venkataraman",
+      "link": "https://sites.google.com/view/srinivasan-aboutme/home",
+      "position": "Assistant Professor",
+      "department": "Department of Design, <strong>IIT Delhi</strong>, India",
+      "departmentLink": "https://www.iitg.ac.in/design/"
+    },
+    {
+      "name": "Prof. Torben Anker Lenau",
+      "link": "https://orbit.dtu.dk/en/persons/torben-anker-lenau",
+      "position": "Associate Professor",
+      "department": "Technical University of Denmark, <strong>Denmark</strong>",
+      "departmentLink": "https://www.dtu.dk/english"
+    },
+    {
+      "name": "Prof. Saeema Ahmed-Kristensen",
+      "link": "https://experts.exeter.ac.uk/34981-saeema-ahmedkristensen",
+      "position": "Professor",
+      "department": "Design Engineering and Innovation, University of Exeter, <strong>England</strong>",
+      "departmentLink": "https://www.exeter.ac.uk/"
+    }
+  ],
+  "projects": {
+    "funded": [
+      {
+        "title": "Investigation of Design process in Informal Sectors",
+        "duration": "December 2020 - December 2022",
+        "amount": "307,700 Swedish Krona",
+        "agency": "Swedish Research Council",
+        "link": "https://www.vr.se/english.html",
+        "description": "<a rel=\"noopener\" target=\"_blank\" class=\"hover:underline hover:text-leaf\" href=\"https://sites.google.com/view/santoshdesign/home\">Prof. Santosh Jagtap (IIT Guwahati)</a>, <a rel=\"noopener\" target=\"_blank\" class=\"hover:underline hover:text-leaf\" href=\"https://scholar.google.nl/citations?user=3SAp_hIAAAAJ&hl=en\">Prof. E.Z. Opiyo (Tanzania)</a>, <a rel=\"noopener\" target=\"_blank\" class=\"hover:underline hover:text-leaf\" href=\"https://scholar.google.com/citations?user=auL11d4AAAAJ&hl=en\">Prof. Andreas Larrson (Sweden)</a>"
+      }
+    ],
+    "other": [
+      {
+        "title": "Support development for bioinspired design"
+      },
+      {
+        "title": "Enabling systematic integration of LLM-based models with design methods for novel idea generation"
+      },
+      {
+        "title": "Investigating the convergent and divergent thinking patterns under different design conditions"
+      },
+      {
+        "title": "Investigating creative cognition in different design conditions"
+      }
+    ]
+  }
+}

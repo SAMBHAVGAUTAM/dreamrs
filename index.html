@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DREAMRS Lab - Design Research and Human Factors at IIIT Delhi">
+    <link href="./output.css" rel="stylesheet">
+    <link href="./custom.css" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>DREAMRS Lab</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <main>
+        <!-- Hero Section -->
+        <section id="Hero" class="relative bg-white dark:bg-gray-900">
+            <!-- Video Container - Full screen height -->
+            <div class="relative w-full h-screen bg-white">
+                <video autoplay loop muted playsinline
+                    class="absolute inset-0 w-full h-full object-contain py-12 md:py-20">
+                    <source src="images/video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <!-- Theme-Adaptive Overlay -->
+                <div class="hero-overlay absolute inset-0"></div>
+
+                <!-- Content Overlay -->
+                <div class="absolute inset-0 flex items-end justify-center pb-20">
+                    <div class="text-center px-4 sm:px-6">
+
+                        <h1
+                            class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-3 sm:mb-6 tracking-tight drop-shadow-[0_2px_2px_rgba(0,0,0,0.4)] whitespace-nowrap">
+                            Welcome to <span class="text-leaf drop-shadow-[0_2px_2px_rgba(0,0,0,0.4)]">DREAMRS</span>
+                            Lab
+                        </h1>
+                        <p
+                            class="text-sm sm:text-base md:text-lg lg:text-xl text-gray-200 mb-6 sm:mb-10 max-w-3xl mx-auto drop-shadow-[0_1px_1px_rgba(0,0,0,0.4)]">
+                            Researching <span class="text-white drop-shadow-[0_1px_1px_rgba(0,0,0,0.4)]">Design
+                                Creativity</span> and <span
+                                class="text-white drop-shadow-[0_1px_1px_rgba(0,0,0,0.4)]">Ergonomics</span> to support
+                            Designing
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                            <a href="#About"
+                                class="btn-hero-primary inline-flex items-center gap-2 text-sm sm:text-base px-4 sm:px-6 py-2.5 sm:py-3">
+                                Explore Our Work
+                                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                                </svg>
+                            </a>
+                            <a href="research.html"
+                                class="btn-hero-secondary inline-flex items-center gap-2 text-sm sm:text-base px-4 sm:px-6 py-2.5 sm:py-3">
+                                View Research
+                                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 5l7 7-7 7">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll Indicator - Hidden on mobile -->
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce hidden sm:block">
+                    <svg class="w-6 h-6 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- About DREAMRS Lab - Creative Redesign -->
+        <section id="About" class="py-6 sm:py-10 px-6 bg-gray-50 dark:bg-gray-900" style="scroll-margin-top: 100px;">
+            <div class="container mx-auto max-w-6xl">
+                <!-- Section Header -->
+                <div class="text-center mb-8 sm:mb-16" data-aos="fade-up">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 dark:text-white">
+                        About <span class="gradient-shimmer">DREAMRS</span> Lab
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">
+                        <span class="font-semibold text-leaf">D</span>esign
+                        <span class="font-semibold text-leaf">R</span>es<span
+                            class="font-semibold text-leaf">ea</span>rch and
+                        Hu<span class="font-semibold text-leaf">m</span>an
+                        Facto<span class="font-semibold text-leaf">rs</span>
+                    </p>
+                </div>
+
+                <!-- Two Focus Areas Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-12">
+                    <!-- Design Research Card -->
+                    <div class="glass-card card-3d rounded-3xl p-8 group hover:shadow-2xl transition-all duration-300"
+                        data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-4">Design Research</h3>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Design Creativity</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Bio-Inspired Design</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Analogical
+                                Reasoning</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Knowledge-Based
+                                Systems</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Design Methods &
+                                Tools</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400">
+                            Exploring innovative approaches to enhance creativity and systematic methodologies in design
+                            processes.
+                        </p>
+                    </div>
+
+                    <!-- Human Factors Card -->
+                    <div class="glass-card card-3d rounded-3xl p-8 group hover:shadow-2xl transition-all duration-300"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-4">Human Factors</h3>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Ergonomics</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">User-Centered
+                                Design</span>
+                            <span class="px-3 py-1 bg-leaf/10 text-leaf text-sm rounded-full">Technical Products</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400">
+                            Developing ergonomic solutions that enhance usability and comfort in technical product
+                            design.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lab Info Bar -->
+                <div
+                    class="glass-card rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-leaf/10 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-leaf" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-gray-600 dark:text-gray-400 text-sm">Founded & Led by</p>
+                            <a href="pi.html"
+                                class="font-semibold text-gray-800 dark:text-white hover:text-leaf transition-colors">Dr.
+                                Sonal Keshwani</a>
+                            <span class="text-gray-500 dark:text-gray-400 text-sm">(Ph.D., IISc Bangalore)</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-leaf/10 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-leaf" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-gray-600 dark:text-gray-400 text-sm">Associated with</p>
+                            <a href="https://hcd.iiitd.ac.in/" target="_blank"
+                                class="font-semibold text-gray-800 dark:text-white hover:text-leaf transition-colors">Human
+                                Centred Design</a>
+                            <span class="text-gray-500 dark:text-gray-400 text-sm">at <a href="https://iiitd.ac.in/"
+                                    target="_blank" class="hover:text-leaf">IIIT Delhi</a></span>
+                        </div>
+                    </div>
+                    <a href="research.html" class="btn-primary inline-flex items-center gap-2 whitespace-nowrap">
+                        Explore Research
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Principal Investigator Section - Creative Redesign -->
+        <section id="PrincipalInvestigator" class="py-12 sm:py-20 px-6 bg-white dark:bg-gray-800/50">
+            <div class="container mx-auto max-w-6xl">
+                <!-- Section Header -->
+                <div class="text-center mb-8 sm:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 dark:text-white">
+                        <span class="gradient-text">Principal</span> Investigator
+                    </h2>
+                </div>
+
+                <!-- Profile Card -->
+                <div class="glass-card rounded-3xl overflow-hidden">
+                    <div class="flex flex-col lg:flex-row">
+                        <!-- Photo Side with Gradient -->
+                        <div class="lg:w-1/3 profile-bg-gradient p-8 flex flex-col items-center justify-center">
+                            <div class="relative">
+                                <div class="absolute -inset-2 profile-glow-gradient rounded-2xl opacity-20 blur-lg">
+                                </div>
+                                <img src="images/prof.png" alt="Dr. Sonal Keshwani"
+                                    class="relative w-40 md:w-52 h-auto rounded-2xl shadow-xl">
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 dark:text-white mt-6 text-center">Dr. Sonal
+                                Keshwani</h3>
+                            <p class="text-leaf font-medium mt-1">Principal Investigator</p>
+                            <p class="text-gray-500 dark:text-gray-400 text-sm">Assistant Professor, IIIT Delhi</p>
+
+                            <!-- Social Links -->
+                            <div class="flex gap-3 mt-6">
+                                <a rel="noopener" href="https://www.linkedin.com/in/sonal-keshwani-5a2034322/"
+                                    target="_blank" class="social-link">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 448 512">
+                                        <path
+                                            d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 0 1 107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z" />
+                                    </svg>
+                                </a>
+                                <a rel="noopener" href="https://scholar.google.co.in/citations?user=NLPFhkMAAAAJ&hl=en"
+                                    target="_blank" class="social-link">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 488 512">
+                                        <path
+                                            d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Content Side -->
+                        <div class="lg:w-2/3 p-8 lg:p-12">
+                            <!-- Key Highlights - Always 3 columns -->
+                            <!-- Cards Removed as per request -->
+
+                            <!-- Bio -->
+                            <div class="pi-content-dynamic text-gray-600 dark:text-gray-300 leading-relaxed">
+                                <p class="mb-3">
+                                    <span class="text-leaf font-bold">Dr. Sonal Keshwani</span> is the Founder and
+                                    Principal
+                                    Investigator of the Design Research and Human Factors Lab (<span
+                                        class="text-leaf font-semibold">DREAMRS</span> Lab),
+                                    Department of Human-Centered Design, IIIT-Delhi. She holds a Ph.D. and an MSc in
+                                    Design
+                                    from <a
+                                        href="https://dm.iisc.ac.in/cpdm/ideaslab/index.html#:~:text=Innovation%2C%20Design%20Study%20and%20Sustainability%20Laboratory%20(IDeaS%20Lab)%20has,training%20and%20supporting%20product%20development"
+                                        class="text-leaf hover:underline">IDeaS Lab, </a><a
+                                        href="https://dm.iisc.ac.in/dm/" class="text-leaf hover:underline">Department of
+                                        Design and
+                                        Manufacturing, </a><a href="https://iisc.ac.in/"
+                                        class="text-leaf hover:underline">Indian
+                                        Institute of Science (IISc), Bangalore</a> (2018), and a B.Tech in Production
+                                    Engineering from G.B. Pant
+                                    University, Pantnagar (2008). Dr. Keshwani serves on the review boards of several
+                                    leading publications,
+                                    including the Journal of Engineering Design (Taylor and Francis), Research in
+                                    Engineering Design
+                                    (Springer), and the ASME IDETC conference. Her research has been published in five
+                                    international
+                                    peer-reviewed SCI journals. She was also a guest researcher at the Japan Advanced
+                                    Institute of Science
+                                    and Technology, where she received the prestigious JASSO scholarship.
+                                </p>
+                                <p class="mb-4">
+                                    In addition to her research, Dr. Keshwani has fostered international collaborations
+                                    with
+                                    institutions
+                                    such as the Technical University of Denmark, Politecnico di Milano, and Ariel
+                                    University. She was a
+                                    founding member of the School of Design and Digital Transmedia at Dayananda Sagar
+                                    University (DSU),
+                                    Bangalore, where she served from 2021 to 2023. Before transitioning to academia, Dr.
+                                    Keshwani gained
+                                    industry experience working with Tata Motors Ltd. from 2008 to 2011.
+                                </p>
+                            </div>
+
+                            <!-- CTA -->
+                            <a href="pi.html" class="btn-primary inline-flex items-center gap-2">
+                                View Full Profile
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="Contact" class="py-20 px-6 bg-gray-50 dark:bg-gray-900">
+            <div class="container mx-auto max-w-6xl">
+                <!-- Section Header -->
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 dark:text-white">
+                        <span class="gradient-text">Contact</span> Us
+                    </h2>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="glass-card rounded-3xl overflow-hidden">
+                    <div class="flex flex-col-reverse lg:flex-row">
+                        <!-- Left Side: Contact Info -->
+                        <div class="w-full lg:w-1/2 p-8 md:p-12">
+                            <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-2">Let's Connect</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-8">
+                                Have questions or want to collaborate? We'd love to hear from you!
+                            </p>
+
+                            <!-- Contact Details -->
+                            <div class="space-y-6">
+                                <!-- Email -->
+                                <a href="mailto:sonal.keshwani@iiitd.ac.in"
+                                    class="flex items-center gap-4 p-4 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-leaf/5 transition-colors group">
+                                    <div
+                                        class="w-12 h-12 rounded-xl bg-leaf/10 flex items-center justify-center group-hover:bg-leaf group-hover:text-white transition-all">
+                                        <svg class="w-6 h-6 text-leaf group-hover:text-white" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
+                                        <p class="font-medium text-gray-800 dark:text-white">sonal.keshwani@iiitd.ac.in
+                                        </p>
+                                    </div>
+                                </a>
+
+                                <!-- Address -->
+                                <div class="flex items-start gap-4 p-4 bg-gray-50 dark:bg-gray-800 rounded-xl">
+                                    <div
+                                        class="w-12 h-12 rounded-xl bg-leaf/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-leaf" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                            </path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">Location</p>
+                                        <p class="font-medium text-gray-800 dark:text-white">A-405, R&D Building</p>
+                                        <p class="text-gray-600 dark:text-gray-400 text-sm">IIIT-Delhi, Okhla Industrial
+                                            Estate, New Delhi, India</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Map -->
+                        <div class="w-full lg:w-1/2 h-72 lg:h-auto">
+                            <iframe class="w-full h-full"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1836.9371132582205!2d77.2704797534296!3d28.544184315205015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3e45d85d3e3%3A0x691393414902968e!2sIIIT-Delhi%20R%26D%20Building!5e0!3m2!1sen!2sin!4v1737124996340!5m2!1sen!2sin"
+                                title="IIIT-Delhi Location" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="env.js"></script>
+    <script src="script.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50,
+            disable: 'mobile' // Disable on mobile for performance
+        });
+    </script>
+</body>
+
+</html>
